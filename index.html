@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solar by Scale · U.S. electricity industry report</title><link rel="stylesheet" href="./style.css"></head>
+<body><main>
+<header><p>U.S. electricity industry report <span>2016–2025</span></p>
+<h1>Solar by Scale</h1>
+<p class="lead">Where did America’s extra solar electricity come from?</p></header>
+<p class="standfirst">Both sizes of solar installation generated more electricity in 2025 than in 2024. Utility-scale plants supplied roughly nine out of every ten additional gigawatt-hours. Change the starting year to see how that finding holds up over a longer interval.</p>
+<section aria-labelledby="change"><h2 id="change">Compare the increase</h2>
+<label for="start">From </label><select disabled id="start"></select> <b> to 2025</b>
+<p id="finding" role="status">Loading the annual figures…</p>
+<dl id="changes"></dl></section>
+<section aria-labelledby="history"><h2 id="history">The decade in generation</h2>
+<p>Annual photovoltaic electricity in terawatt-hours (TWh). Bars start at zero and share one scale. The second column is an estimate.</p>
+<table><thead><tr><th scope="col">Year</th><th scope="col">Utility-scale</th><th scope="col">Small-scale</th></tr></thead>
+<tbody id="years"></tbody></table></section>
+<footer><h2>Source and scope</h2><p>U.S. Energy Information Administration, Electric Power Monthly, Table 1.1.A, December 2026 release. Photovoltaic (PV) panels turn sunlight into electricity. The two series exclude solar thermal generation. We compare annual electricity output. These figures alone cannot explain changes in construction, weather or costs.</p>
+<p>One thousand megawatt-hours equals one gigawatt-hour (GWh). We add the two published, rounded series for our comparisons. EIA’s independently rounded totals can differ by 1 GWh.</p>
+<a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_1_01_a">Read the EIA table</a> · <a href="./solar.csv" download>Download source figures (CSV)</a></footer>
+<noscript>Enable JavaScript to compare years, or download the CSV to inspect the figures.</noscript>
+</main><script type="module" src="./app.mjs"></script></body></html>
